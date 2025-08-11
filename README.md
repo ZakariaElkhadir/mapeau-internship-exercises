@@ -3,7 +3,7 @@
 This repository contains my solutions for the technical exercises requested by mapeau.ma as part of their ReactJS internship recruitment process.
 
 ## Exercise 1 - Firestore NoSQL Structure
-
+- Created a class diagram (`class-diagram.svg`) showing the relationships between system entities.
 - Designed a Firestore database structure in JSON format for managing skin diagnostics.
 - Includes collections for users and professional users with nested diagnostics.
 
@@ -13,4 +13,3 @@ This repository contains my solutions for the technical exercises requested by m
 - Linear regression implementation in TypeScript (`linear-regression.ts`).
 
 Feel free to review the files for details.
-
