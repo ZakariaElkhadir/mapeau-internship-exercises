@@ -1,0 +1,66 @@
+
+  "users": {
+    "userId_123": {
+      "name": "Zakaria Elkhadir",
+      "diagnostics": {
+        "diagId_1": {
+          "diagnosticPhotoUrl": "https://cdn.prod.website-files.com/6600e1eab90de089c2d9c9cd/669726e7b6388b54f9aa2769_66553f0390479b8e5a3fc524_image_CMEex1C1_1716770910814_raw.jpeg",
+          "scores": {
+            "elasticity": 90,
+            "oiliness": 80,
+            "sensitivity": 80,
+            "thickness": 80,
+            "roughness": 90
+          },
+          "recommendedProduct": {
+            "barcode": "1234567890"
+          },
+          "createdAt": "2025-08-11T14:00:00Z"
+        },
+        "diagId_2": {
+          "diagnosticPhotoUrl": "https://cdn.prod.website-files.com/6600e1eab90de089c2d9c9cd/669726e7b6388b54f9aa2769_66553f0390479b8e5a3fc524_image_CMEex1C1_1716770910814_raw.jpeg",
+          "scores": {
+            "elasticity": 90,
+            "oiliness": 80,
+            "sensitivity": 80,
+            "thickness": 80,
+            "roughness": 90
+          },
+          "recommendedProduct": {
+            "barcode": "0987654321"
+          },
+          "createdAt": "2025-08-11T14:00:00Z"
+        }
+      }
+    }
+  },
+  "professionalUsers": {
+    "proUserId_213": {
+      "name": "Skin Expert",
+      "clients": {
+        "client_1": {
+          "firstName": "hamid",
+          "lastName": "hasseini",
+          "email": "hasseini.hamid@example.com",
+          "phoneNumber": "+212-656-789089",
+          "diagnostics": {
+            "diagId_1": {
+              "diagnosticPhotoUrl": "https://mockmind-api.uifaces.co/content/human/122.jpg",
+              "scores": {
+                "elasticity": 90,
+                "oiliness": 80,
+                "sensitivity": 80,
+                "thickness": 80,
+                "roughness": 90
+              },
+              "recommendedProduct": {
+                "barcode": "1234567890"
+              },
+              "createdAt": "2025-08-11T14:00:00Z"
+            }
+          }
+        }
+      }
+    }
+  }
+}
