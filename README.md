@@ -4,7 +4,7 @@ This repository contains my solutions for the technical exercises requested by m
 
 ## Exercise 1 - Firestore NoSQL Structure
 
-![Class Diagram](class-diagram.svg)
+![Class Diagram](class-diagram.png)
 
 - Created a class diagram (`class-diagram.svg`) showing the relationships between system entities.
 - Designed a Firestore database structure in JSON format for managing skin diagnostics.
