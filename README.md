@@ -3,10 +3,12 @@
 This repository contains my solutions for the technical exercises requested by mapeau.ma as part of their ReactJS internship recruitment process.
 
 ## Exercise 1 - Firestore NoSQL Structure
+
+![Class Diagram](class-diagram.svg)
+
 - Created a class diagram (`class-diagram.svg`) showing the relationships between system entities.
 - Designed a Firestore database structure in JSON format for managing skin diagnostics.
 - Includes collections for users and professional users with nested diagnostics.
-
 
 ## Exercise 2 - Mathematics
 
